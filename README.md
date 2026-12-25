@@ -12,8 +12,8 @@
 ## 下载安装
 
 - 下载页：<https://wjywjy074017.github.io/craftc-c/>
-- 安装包：CraftC-C-0.5.8-Setup-x64.exe（217.4 MB）
-- SHA-256：`39783e773317a336a8a01cf5337ac2d431c6dac7b2a347a0b98f57dfa4a5c400`
+- 安装包：CraftC-C-0.5.9-Setup-x64.exe（217.4 MB）
+- SHA-256：`f25018c98ab0253d61320c191463cb80a87e862f1ec94db21aa049215d1b2ecf`
 - 发布页：<https://github.com/wjywjy074017/craftc-c/releases>
 
 ## 从源码构建
